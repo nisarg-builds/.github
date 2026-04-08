@@ -1,7 +1,6 @@
-# .github
-# hey, we're nisarg-builds 👋
+# hey, welcome to nisarg-builds 👋
 
-we like building things — sometimes useful, sometimes just for fun, always with care.
+i like building things — sometimes useful, sometimes just for fun, always with care.
 
 this is where ideas turn into apps, side projects get out of hand (in a good way), and every repo tells a little story.
 
